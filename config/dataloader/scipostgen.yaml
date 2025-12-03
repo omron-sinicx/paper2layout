@@ -1,0 +1,7 @@
+defaults:
+  - train:
+    - scipostgen_mm
+  - dev:
+    - scipostgen_mm
+  - test:
+    - scipostgen_mm

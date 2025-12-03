@@ -1,0 +1,16 @@
+_target_: paper2layout.dataloader.SciPostGenMMDataLoader
+
+dataset: 
+  _target_: paper2layout.datasets.SciPostGenMMDataset
+  dataset_root: ${dataset_root}
+  split: "dev"
+  num_chunks: ${num_chunks}
+  tokenizer: ${tokenizer}
+  image_processor: ${image_processor}
+  pool_size: -1
+  metadata_only: false
+
+batch_size: ${batch_size}
+shuffle: false
+num_workers: ${num_workers}
+  

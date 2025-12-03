@@ -1,0 +1,28 @@
+version: "3.9"
+services:
+  paper2layout:
+    image: paper2layout
+    build:
+      context: .
+      dockerfile: Dockerfile
+    runtime: nvidia
+    shm_size: 64g
+    volumes:
+      - type: bind    # code
+        source: .
+        target: /workspace
+      - type: bind
+        source: $DATASET_ROOT
+        target: /datasets
+        # read_only: true
+    working_dir: /workspace
+    stdin_open: true
+    tty: true
+    environment:
+      - PYTHONUNBUFFERED=1 
+      - OPENAI_API_KEY=$OPENAI_API_KEY
+      - OPENAI_ORGANIZATION_ID=$OPENAI_ORGANIZATION_ID
+    ports:
+      - 8881
+      - 6661
+    command: bash

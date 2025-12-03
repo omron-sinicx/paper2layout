@@ -1,0 +1,2 @@
+_target_: paper2layout.models.BBoxDualEncoder
+proj_dim: 256

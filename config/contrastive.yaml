@@ -1,0 +1,29 @@
+defaults:
+  - dataloader: scipostgen
+  - model: dual_dit
+  - _self_
+
+exp_name: default
+dataset_root: /datasets/scipostgen
+output_root: outputs/retrieval_contrastive
+seed: 0
+
+train_pool_size: -1
+
+tokenizer: "microsoft/deberta-v3-base"
+image_processor: "microsoft/dit-base"
+num_chunks: 8
+num_workers: 4
+
+paper_type: "documents"  # ""documents" or "figures" or "tables"
+poster_type: "layout" # "layout" or "canvas"
+
+epochs: 20
+total_batch_size: 128
+batch_size: null  # Will be set to total_batch_size / accumulation_steps
+learning_rate: 1e-5
+weight_decay: 0.01
+
+hydra:
+  run:
+    dir: logs/hydra/${now:%Y-%m-%d_%H-%M-%S}

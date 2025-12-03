@@ -1,0 +1,21 @@
+_target_: paper2layout.dataloader.SciPostGenMMDataLoader
+
+dataset: 
+  _target_: paper2layout.datasets.SciPostGenMMDataset
+  dataset_root: ${dataset_root}
+  split: "train"
+  num_chunks: ${num_chunks}
+  tokenizer: ${tokenizer}
+  image_processor: ${image_processor}
+  pool_size: ${train_pool_size}
+  metadata_only: false
+
+sampler:
+  _target_: torch.utils.data.DistributedSampler
+  shuffle: true
+  drop_last: false
+
+batch_size: ${batch_size}
+shuffle: true
+num_workers: ${num_workers}
+

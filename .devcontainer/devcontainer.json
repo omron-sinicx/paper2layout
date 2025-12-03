@@ -1,0 +1,20 @@
+{
+  "name": "paper2layout",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "paper2layout",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "user1234",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      },
+      "extensions": [
+        "ms-python.python",
+				"GitHub.copilot",
+				"GitHub.copilot-chat",
+        "ritwickdey.LiveServer"
+      ]
+    }
+  }
+}
