@@ -149,6 +149,10 @@ python scripts/visualize_layout.py --exp-dir path/to/layout_dir/exp-name
 ## Acknowledgement
 This work was supported by JST Moonshot R\&D Program, Grant Number JPMJMS2236.
 
+This code uses portions of the following repositories, which are licensed under the MIT License:
+- https://github.com/mayu-ot/ltsim
+- https://github.com/microsoft/LayoutGeneration
+
 ## Citation
 ```
 @misc{Inadumi-etal_2025_arXiv,
