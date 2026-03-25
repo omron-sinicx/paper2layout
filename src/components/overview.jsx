@@ -17,6 +17,17 @@ export default class Overview extends React.Component {
           className="uk-align-center uk-responsive-width"
           alt=""
         />
+        {this.props.description && (
+          <p className="uk-text-secondary uk-text-center uk-margin-bottom">
+            <span
+              className="uk-label uk-label-primary uk-text-center uk-text-bold"
+              style={{ fontFamily: 'Poppins' }}
+            >
+              TL;DR
+            </span>{' '}
+            <span className="uk-text-secondary">{this.props.description}</span>
+          </p>
+        )}
         <h2 className="uk-text-bold uk-heading-line uk-text-center">
           <span>Abstract</span>
         </h2>

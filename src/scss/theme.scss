@@ -50,3 +50,31 @@ $base-focus-outline-style: none;
 @import 'uikit/src/scss/mixins-theme.scss';
 @import 'uikit/src/scss/uikit.scss';
 @import 'normalize.css/normalize.css';
+
+.retriever-slideshow {
+  height: 420px; // 必要に応じて調整
+}
+
+.retriever-slideshow > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.retriever-slideshow img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.result-slideshow .uk-slidenav {
+  color: #888;
+}
+
+.result-slideshow .uk-slidenav:hover,
+.result-slideshow .uk-slidenav:focus {
+  color: #555;
+}

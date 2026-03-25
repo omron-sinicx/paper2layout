@@ -1,16 +1,10 @@
 import React from 'react';
-import { render } from 'react-dom';
 
 export default class Authors extends React.Component {
-  constructor(props) {
-    super(props);
-  }
-
   render() {
-    const columnMaxLen =
-      this.props.authors.length > 4 ? 3 : this.props.authors.length;
-    const authorClass = `uk-width-1-${columnMaxLen} uk-width-1-${this.props.authors.length}@m`;
-    const affiliationClass = `uk-width-1-${this.props.affiliations.length} uk-margin-small-top`;
+    const authorClass = 'uk-width-1-1 uk-width-1-2@s uk-width-1-3@m';
+    const affiliationClass = 'uk-width-1-1 uk-width-1-2@s';
+
     return (
       <div>
         <div
@@ -20,7 +14,12 @@ export default class Authors extends React.Component {
           {this.props.authors.map((author, idx) => {
             return (
               <span className={authorClass} key={'author-' + idx}>
-                <a target="_blank" className="uk-link-toggle" href={author.url}>
+                <a
+                  target="_blank"
+                  rel="noreferrer"
+                  className="uk-link-toggle"
+                  href={author.url}
+                >
                   {author.name}
                 </a>
                 <sup>{author.affiliation.join(',')}</sup>
@@ -28,8 +27,9 @@ export default class Authors extends React.Component {
             );
           })}
         </div>
+
         <div
-          className="uk-text-primary uk-text-center uk-grid-collapse"
+          className="uk-text-primary uk-text-center uk-grid-collapse uk-margin-small-top"
           data-uk-grid
         >
           {this.props.affiliations.map((affiliation, idx) => {
@@ -40,7 +40,10 @@ export default class Authors extends React.Component {
               </span>
             );
           })}
-          <span className="uk-width-1-1">{this.props.meta}</span>
+        </div>
+
+        <div className="uk-text-primary uk-text-center uk-margin-small-top">
+          {this.props.meta}
         </div>
       </div>
     );
