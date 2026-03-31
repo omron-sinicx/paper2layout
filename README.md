@@ -4,7 +4,7 @@ This repository contains the implementation of our Retrieval-Augmented Poster La
 **SciPostGen: Bridging the Gap between Scientific Papers and Poster Layouts**, Shun Inadumi, Shohei Tanaka, Tosho Hirasawa, Atsushi Hashimoto, Koichiro Yoshino and Yoshitaka Ushiku.
 
 [![arXiv](https://img.shields.io/badge/arXiv-2505.11726-b31b1b.svg)](https://arxiv.org/abs/2511.22490)
-
+[![Project Page](https://img.shields.io/badge/Project-Page-green)](https://omron-sinicx.github.io/paper2layout/)
 
 ## Requirements
 - Docker (tested with: Docker version 24.0.5, build ced0996)
@@ -155,11 +155,10 @@ This code uses portions of the following repositories, which are licensed under 
 
 ## Citation
 ```
-@misc{Inadumi-etal_2025_arXiv,
+@inproceedings{Inadumi_2026_SciPostGen,
     title={{SciPostGen}: Bridging the Gap between Scientific Papers and Poster Layouts}, 
     author={Shun Inadumi and Shohei Tanaka and Tosho Hirasawa and Atsushi Hashimoto and Koichiro Yoshino and Yoshitaka Ushiku},
-    year={2025},
-    howpublished={arXiv:2511.22490},
-    url={https://arxiv.org/abs/2511.22490}
+    booktitle = {Findings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+    year={2026}
 }
 ```
