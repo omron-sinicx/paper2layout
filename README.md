@@ -146,6 +146,17 @@ python scripts/evaluate_layout.py --exp-dir path/to/layout_dir/exp-name
 python scripts/visualize_layout.py --exp-dir path/to/layout_dir/exp-name
 ```
 
+### Inference Layout Retriever
+Following scripts retrieve top-k poster layouts for papers using the retriever and export retrieved layouts as PPTX files for visualization. 
+Input papers should be placed in `demo/paper_input/*.pdf`, and output PPTX files will be saved to `demo/poster_output/pptx/*.pptx`.
+```bash
+python scripts/demo/inference.py \
+    --vector-store-dir path/to/embeddings \
+    --encoder-path path/to/model.pt
+
+python scripts/demo/convert_json_to_pptx.py 
+```
+
 ## Acknowledgement
 This work was supported by JST Moonshot R\&D Program, Grant Number JPMJMS2236.
 
