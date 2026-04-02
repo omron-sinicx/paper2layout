@@ -31,8 +31,8 @@ authors:
     position: Principal Investigator
     url: https://atsushihashimoto.github.io/cv/
   - name: Koichiro Yoshino 
-    affiliation: [4, 3, 2]
-    position: Associate Professor
+    affiliation: [3, 2]
+    position: Professor
     url: https://pomdp.net/
   - name: Yoshitaka Ushiku
     affiliation: [1]
@@ -41,8 +41,7 @@ authors:
 affiliations:
   - OMRON SINIC X Corporation
   - NARA Institute of Science and Technology
-  - Guardian Robot Project, RIKEN
-  - Institute of Science Tokyo
+  - The University of Osaka
 
 meta:
   - '* Work done during an internship at OMRON SINIC X Corporation.'

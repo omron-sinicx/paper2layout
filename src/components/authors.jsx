@@ -3,7 +3,7 @@ import React from 'react';
 export default class Authors extends React.Component {
   render() {
     const authorClass = 'uk-width-1-1 uk-width-1-2@s uk-width-1-3@m';
-    const affiliationClass = 'uk-width-1-1 uk-width-1-2@s';
+    const affiliationClass = `uk-width-1-${this.props.affiliations.length} uk-margin-small-top`;
 
     return (
       <div>
